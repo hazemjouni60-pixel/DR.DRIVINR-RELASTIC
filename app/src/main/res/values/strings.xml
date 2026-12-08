@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Real Drive</string>
+    <string name="title_garage_hub">Garage &amp; Missions</string>
+    <string name="action_drive_now">Start Driving</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_restart">Restart Run</string>
+    <string name="action_garage">Missions</string>
+    <string name="action_settings">Settings</string>
+    <string name="cd_steering_wheel">Interactive steering wheel</string>
+    <string name="cd_gas_pedal">Accelerator pedal</string>
+    <string name="cd_brake_pedal">Brake pedal</string>
+    <string name="cd_left_signal">Left turn signal</string>
+    <string name="cd_right_signal">Right turn signal</string>
+    <string name="cd_hazard">Hazard lights</string>
+    <string name="cd_headlights">Headlights toggle</string>
+    <string name="cd_horn">Car horn</string>
+    <string name="cd_wipers">Windshield wipers</string>
+    <string name="cd_camera_toggle">Switch camera view</string>
+    <string name="cd_pause">Pause game</string>
+</resources>
